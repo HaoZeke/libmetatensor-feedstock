@@ -1,13 +1,14 @@
-{% set version = "0.1.19" %}
-{% set url_base = "https://github.com/lab-cosmo/metatensor/releases/download" %}
+{% set version = "0.2.0.rc3" %}
+{% set upstream_version = "0.2.0-rc3" %}
+{% set url_base = "https://github.com/metatensor/metatensor/releases/download" %}
 
 package:
   name: libmetatensor
   version: {{ version }}
 
 source:
-  url: {{ url_base }}/metatensor-core-v{{ version }}/metatensor-core-cxx-{{ version }}.tar.gz
-  sha256: 2d319186057cf6da8fe39cc4f961baccce59c4486223113ce554632ae7765e26
+  url: {{ url_base }}/metatensor-core-v{{ upstream_version }}/metatensor-core-cxx-{{ upstream_version }}.tar.gz
+  sha256: 99935f388f3a5b373f0f0513c97f7984cd67ca8cfd3455c37d4b0de0888f19c0
 
 build:
   number: 0
